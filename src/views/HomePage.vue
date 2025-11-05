@@ -58,7 +58,6 @@
 <script lang="ts">
 import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar, IonCard, IonCardContent, IonGrid, IonRow , IonCardHeader, IonCardTitle, IonButton } from '@ionic/vue';
 import { defineComponent } from 'vue';
-import axios from 'axios'
 
 
 export default defineComponent({
@@ -127,10 +126,6 @@ export default defineComponent({
     // },
   }
 });
-
-function forceRerender() {
-throw new Error('Function not implemented.');
-}
 </script>
 
 <style scoped>

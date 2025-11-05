@@ -3,8 +3,7 @@ import { CapacitorConfig } from '@capacitor/cli';
 const config: CapacitorConfig = {
   appId: 'io.ionic.starter',
   appName: 'chucky-jokes',
-  webDir: 'dist',
-  bundledWebRuntime: false
+  webDir: 'dist'
 };
 
 export default config;
